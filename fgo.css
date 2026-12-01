@@ -156,3 +156,12 @@ footer { padding: 25px 15px; color: var(--muted); font-size: .8rem; text-align: 
   .gem-grid { grid-template-columns: 1fr; }
   .priority-edit input { width: 65px; }
 }
+
+/* Banniere & Event */
+.image-section { margin: 28px 0; padding: 25px; background: rgba(17, 29, 43, .92); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 12px 35px rgba(0,0,0,.2); }
+.image-preview { display:block; width:100%; padding:0; border:1px solid var(--border); border-radius:9px; overflow:hidden; background:#0d1724; }
+.image-preview img { display:block; width:100%; height:auto; transition:transform .25s; }
+.image-preview:hover img { transform:scale(1.015); }
+.image-dialog { width:min(96vw, 1400px); max-width:96vw; max-height:94vh; padding:12px; overflow:auto; background:#0b111b; border-color:var(--gold); }
+.image-dialog img { display:block; max-width:100%; max-height:82vh; width:auto; height:auto; margin:10px auto 0; object-fit:contain; }
+.image-close { display:block; margin-left:auto; }

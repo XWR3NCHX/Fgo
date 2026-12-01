@@ -246,3 +246,17 @@ async function init() {
   renderBond();
 }
 init();
+
+
+// Agrandissement des images Banniere et Event
+const imageDialog = document.getElementById('imageDialog');
+const expandedImage = document.getElementById('expandedImage');
+document.querySelectorAll('.image-preview').forEach(button => {
+  button.addEventListener('click', () => {
+    expandedImage.src = button.dataset.fullImage;
+    expandedImage.alt = button.querySelector('img').alt;
+    imageDialog.showModal();
+  });
+});
+document.getElementById('closeImageDialog').addEventListener('click', () => imageDialog.close());
+imageDialog.addEventListener('click', event => { if (event.target === imageDialog) imageDialog.close(); });
